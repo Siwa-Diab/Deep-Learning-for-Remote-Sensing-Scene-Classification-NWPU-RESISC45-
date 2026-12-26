@@ -1,0 +1,2 @@
+# Deep-Learning-for-Remote-Sensing-Scene-Classification-NWPU-RESISC45-
+Focuses on multi-class remote sensing image classification using the NWPU-RESISC45 dataset, which consists of 45 scene categories of aerial imagery.  The objective was to investigate how different CNN architectures, optimization , regularization techniques, and transfer learning approaches influence model performance, accuracy, and generalization.
